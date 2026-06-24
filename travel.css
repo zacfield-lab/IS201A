@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  font-family: 'Inter', Arial, sans-serif;
+  color: #1f2937;
+  background-color: #e8f1fb;
+}
+
+.page-header {
+  padding: 40px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: white;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 2.7rem;
+}
+
+.page-header p {
+  margin: 12px auto 0;
+  max-width: 720px;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.container {
+  width: min(1100px, 100% - 32px);
+  margin: 0 auto;
+  padding: 24px 0;
+}
+
+.section-card {
+  background-color: rgba(255, 255, 255, 0.96);
+  border-radius: 20px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+  padding: 28px 32px;
+  margin-bottom: 24px;
+}
+
+.section-card h2 {
+  margin-top: 0;
+  color: #111827;
+}
+
+.travel-image {
+  width: 100%;
+  border-radius: 18px;
+  display: block;
+  margin: 20px 0;
+}
+
+.travel-list {
+  margin-left: 24px;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.travel-list li {
+  margin-bottom: 0.9rem;
+}
+
+.video-frame {
+  width: 100%;
+  min-height: 360px;
+  border: none;
+  border-radius: 16px;
+}
+
+.button-link,
+.back-link {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 12px 20px;
+  background-color: #1d4ed8;
+  color: white;
+  text-decoration: none;
+  border-radius: 999px;
+  transition: background-color 0.2s ease;
+}
+
+.page-actions {
+  width: min(1100px, 100% - 32px);
+  margin: 0 auto;
+  padding: 20px 0 0;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.page-actions .button-link {
+  margin-top: 0;
+}
+
+.button-link:hover,
+.back-link:hover {
+  background-color: #1e40af;
+}
+
+.highlight-box {
+  background-color: #eff6ff;
+  border-left: 4px solid #2563eb;
+  padding: 18px 20px;
+  margin-top: 16px;
+}
+
+footer {
+  text-align: center;
+  color: #475569;
+  font-size: 0.95rem;
+  padding: 20px 0 40px;
+}
+
+@media (max-width: 720px) {
+  .page-header h1 {
+    font-size: 2rem;
+  }
+
+  .section-card {
+    padding: 22px;
+  }
+}
