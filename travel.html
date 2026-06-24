@@ -4,55 +4,73 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Travel Stories and Plans</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="travel.css" />
   </head>
   <body>
     <header class="page-header">
-      <h1>Travel Stories and Plans</h1>
+      <h1>Travelling: My Newly Discovered Favorite Hobby</h1>
       <p>
-        A personal travel page celebrating destinations, planning tips, and the
-        joy of exploring new places. This page is custom HTML + CSS from scratch,
-        with a unique design and travel content.
+        All growing up I had never left the country. After my first trip to Europe, I realized how much I loved traveling and exploring new places. This page is a collection of my favorite destinations and travel tips.
       </p>
     </header>
 
-    <div class="page-actions">
-      <a class="button-link" href="#favorite-destinations">Jump to Favorite Destinations</a>
-    </div>
+    <nav class="top-nav">
+      <div class="nav-left">
+        <a class="button-link" href="#video">Jump to Video</a>
+      </div>
+      <div class="nav-right">
+        <a class="nav-link" href="index.html">My Professional Résumé</a>
+        <a class="nav-link" href="game.html">Play Game</a>
+      </div>
+    </nav>
 
     <main class="container">
-      <section class="section-card" id="favorite-destinations">
-        <h2>Favorite Destinations</h2>
-        <p>
-          These are the places I love most. Each destination has a story, a local
-          flavor, and a set of travel lessons I keep using.
-        </p>
-        <ol class="travel-list">
-          <li>
-            Santorini, Greece
-            <ul>
-              <li>Sunset walks along the blue-domed churches.</li>
-              <li>Fresh seafood paired with crisp white wine.</li>
-            </ul>
-          </li>
-          <li>
-            Kyoto, Japan
-            <ul>
-              <li>Serene temples and hidden gardens.</li>
-              <li>Seasonal food markets and calm tea houses.</li>
-            </ul>
-          </li>
-          <li>
-            New Zealand
-            <ul>
-              <li>Road trips through dramatic coastlines.</li>
-              <li>Friendly towns and unforgettable hiking trails.</li>
-            </ul>
-          </li>
-        </ol>
-      </section>
+      <div class="section-row">
+        <section class="section-card" id="favorite-destinations">
+          <h2>Favorite Destinations</h2>
+          <p>
+            These are the places I love most. Each destination has a story, a local
+            flavor, and a set of travel lessons I keep using.
+          </p>
+          <ol class="travel-list">
+            <li>
+              Amalfi Coast
+              <ul>
+                <li>Cliffside villages, lemon groves, and scenic coastal drives.</li>
+                <li>Fresh seafood and vibrant seaside sunsets.</li>
+              </ul>
+            </li>
+            <li>
+              The Cotswolds
+              <ul>
+                <li>Quaint stone villages and rolling green hills.</li>
+                <li>Cozy tea rooms and historic country inns.</li>
+              </ul>
+            </li>
+            <li>
+              Mont St Michel
+              <ul>
+                <li>Medieval abbey perched above a tidal island.</li>
+                <li>Unique tides and a timeless island village experience.</li>
+              </ul>
+            </li>
+          </ol>
+        </section>
+          <aside class="section-card">
+            <h2>Captured Moment</h2>
+            <img
+              class="travel-image"
+              src="Trevi.JPG"
+              alt="Me at the Trevi Fountain with two friends"
+            />
+            <p style="color:var(--muted); font-size:0.95rem; margin-top:8px;">Me at the Trevi Fountain with two friends — one of my favorite travel memories.</p>
+          </aside>
+        </div>
 
-      <section class="section-card">
+        <section class="section-card">
         <h2>Why Travel Matters</h2>
         <p>
           Traveling helps me learn new cultures, practice patience, and discover
@@ -88,37 +106,20 @@
         </div>
       </section>
 
-      <section class="section-card">
-        <h2>Travel Photo</h2>
-        <img
-          class="travel-image"
-          src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80"
-          alt="Ocean view from a coastal travel destination"
-        />
-      </section>
-
-      <section class="section-card">
-        <h2>Travel Inspiration Video</h2>
+      <section class="section-card" id="video">
+        <h2>Europe Highlights</h2>
         <p>
-          Watch this short video for ideas on how to make your next trip memorable.
+          Watch this short video for ideas on places you can visit.
         </p>
         <iframe
           class="video-frame"
-          src="https://www.youtube.com/embed/1ZYbU82GVz4"
+          src="https://www.youtube.com/watch?v=O4PmcP9ecE4"
           title="Travel Inspiration Video"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowfullscreen
         ></iframe>
       </section>
 
-      <section class="section-card">
-        <h2>Resume and Professional Pages</h2>
-        <p>
-          This scratch page is separate from the professional resume content. Use
-          the link below to return to the resume page.
-        </p>
-        <a class="button-link" href="index.html">Back to Resume</a>
-      </section>
     </main>
 
     <footer>
